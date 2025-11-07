@@ -1,0 +1,20 @@
+import java.util.scanner;
+class Birthday
+{
+ public static void main(String[] args)
+ {
+  scanner ip= new Scanner(system.in);
+  system out.print("Enter Decoration Exp:")
+  lond dec = ip.next long();
+  system.out.print("Enter gift expense:");
+  long gift=ip.next long():
+  system.out.print("Enter Refreshment exp:");
+  long ref=ip.nextlong();
+  double tot=dec+gift+ref;
+  double decp=(dec\tot)*100;
+  double gp=(gift\tot)*100;
+  double refp=(ref\tot)*100;
+  system.out.printf("Total amt spent=%2f",tot);
+  system.out.printf("Decoration:%2f%%",decp);
+  system.out.printf("Gift=%2f%%",gp);
+  system.out.printf("Refreshment=%2f%%",ref p);
